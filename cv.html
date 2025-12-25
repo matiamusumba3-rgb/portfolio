@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #f5f5f5;
+        }
+        
+        .cv-container {
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .cv-profile-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2563eb;
+            margin: 0 auto 20px;
+            display: block;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            color: #2563eb;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            color: #2563eb;
+            font-size: 1.5em;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-item i {
+            color: #2563eb;
+            width: 20px;
+        }
+        
+        .education-item, .skill-item {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .education-item::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .education-item h3 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .education-item p {
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .skill-category h4 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .skill-category li {
+            padding: 5px 0;
+            color: #555;
+        }
+        
+        .skill-category li::before {
+            content: '✓ ';
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .experience-item, .project-item {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .experience-item h3, .project-item h3 {
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        .experience-item .date, .project-item .date {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .experience-item ul, .project-item ul {
+            margin-left: 20px;
+            color: #555;
+        }
+        
+        .experience-item li, .project-item li {
+            margin-bottom: 5px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .cv-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cv-container">
+        <div class="header">
+            <img src="profile.jpg.jpeg" alt="Musumba Matia - BEICT Student, Musician, Web Designer" class="cv-profile-image" id="cvProfileImg" onerror="this.style.display='none';">
+            <h1>Musumba Matia</h1>
+            <p>BEICT Student | Musician | Web Designer</p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Contact Information</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>0755403794</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-university"></i>
+                    <span>Muteesa I Royal University</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-book"></i>
+                    <span>Bachelor of Education in ICT</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p>
+                <strong>Musumba Matia</strong> is a dedicated second-year student at Muteesa I Royal University pursuing a 
+                Bachelor of Education in ICT (BEICT) with CRE (Christian Religious Education) as a minor subject. Passionate 
+                about technology, education, and music. Specializes in static web design, church music ministry, and music training. 
+                Combines technical expertise with creative skills and faith-based values to deliver exceptional results in 
+                education and web development.
+            </p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <h3>Bachelor of Education in ICT (BEICT)</h3>
+                <p><strong>Muteesa I Royal University</strong></p>
+                <p>Second Year Student (Current)</p>
+                <p><strong>Major:</strong> Information and Communication Technology</p>
+                <p><strong>Minor:</strong> CRE (Christian Religious Education)</p>
+            </div>
+            <div class="education-item">
+                <h3>A-Level (Senior 6)</h3>
+                <p><strong>St. Ambrosio S.S. Kyengeza</strong></p>
+                <p><strong>2022 - 2023</strong></p>
+                <p><strong>Subject:</strong> Music (S.5 - S.6)</p>
+            </div>
+            <div class="education-item">
+                <h3>O-Level (Senior 4)</h3>
+                <p><strong>St. Ambrosio S.S. Kyengeza</strong></p>
+                <p><strong>2017 - 2020</strong></p>
+                <p><strong>Subject:</strong> Music (S.1 - S.4)</p>
+            </div>
+            <div class="education-item">
+                <h3>Primary Education</h3>
+                <p><strong>St. Francis of Assisi Primary School, Kiwamirembe</strong></p>
+                <p><strong>2016</strong> - Primary 7 (P.7)</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Leadership Experience</h2>
+            <p>
+                Throughout my educational journey, I have actively served in various leadership roles, 
+                developing skills in team management, communication, and organizational abilities. 
+                My leadership experience continues to date, where I apply these skills in both 
+                academic and extracurricular activities, including music ministry and student organizations.
+            </p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Web Development</h4>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Web Design</li>
+                        <li>Static Website Development</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Music</h4>
+                    <ul>
+                        <li>Sight-Reading</li>
+                        <li>Music Training & Education</li>
+                        <li>Church Music Ministry</li>
+                        <li>Music Theory</li>
+                        <li>Vocal/Instrumental Training</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Education & ICT</h4>
+                    <ul>
+                        <li>ICT Education</li>
+                        <li>Curriculum Development</li>
+                        <li>Teaching Methodologies</li>
+                        <li>Educational Technology</li>
+                        <li>Student Assessment</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>CRE (Christian Religious Education)</h4>
+                    <ul>
+                        <li>Religious Education</li>
+                        <li>Biblical Studies</li>
+                        <li>Faith Integration</li>
+                        <li>Moral Education</li>
+                        <li>Religious Curriculum Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-item">
+                <h3>Church Musician</h3>
+                <p class="date">Ongoing</p>
+                <ul>
+                    <li>Specialize in sight-reading and music training</li>
+                    <li>Provide music education and training to church members</li>
+                    <li>Contribute to worship services and musical programs</li>
+                    <li>Develop and implement music training curricula</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <h3>Static Web Designer</h3>
+                <p class="date">Ongoing</p>
+                <ul>
+                    <li>Design and develop responsive static websites</li>
+                    <li>Create modern, user-friendly web interfaces</li>
+                    <li>Implement best practices in web design and development</li>
+                    <li>Ensure cross-browser compatibility and mobile responsiveness</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Projects & Achievements</h2>
+            <div class="project-item">
+                <h3>Web Design Projects</h3>
+                <p>Developed multiple static websites with modern design principles, focusing on user experience and responsive layouts.</p>
+            </div>
+            <div class="project-item">
+                <h3>Music Training Programs</h3>
+                <p>Created and implemented music training programs for church members, focusing on sight-reading and musical proficiency.</p>
+            </div>
+            <div class="project-item">
+                <h3>Educational Content Development</h3>
+                <p>Developed educational materials and resources for ICT education, combining technical knowledge with effective teaching methods.</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Additional Information</h2>
+            <p>
+                <strong>Languages:</strong> English (Fluent)<br>
+                <strong>Interests:</strong> Technology, Music, Education, Web Development, Church Ministry<br>
+                <strong>Availability:</strong> Available for web design projects and music training opportunities
+            </p>
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 2px solid #e0e0e0; color: #666;">
+            <p>For more information, please contact via WhatsApp: <strong>0755403794</strong></p>
+            <button onclick="window.print()" style="margin-top: 20px; padding: 12px 30px; background: #2563eb; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; font-weight: 600;">
+                <i class="fas fa-print"></i> Print / Save as PDF
+            </button>
+        </div>
+    </div>
+    
+    <script>
+        // Print functionality
+        window.onload = function() {
+            // You can add print functionality here if needed
+            console.log('CV loaded. Press Ctrl+P to print as PDF.');
+        };
+    </script>
+</body>
+</html>
+
